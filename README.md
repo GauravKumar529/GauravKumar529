@@ -1,13 +1,14 @@
 # 💫 About Me
 
 👨‍💻 **Hey, I'm Gaurav!**  
-Currently learnign** DSA** 🔥
+Currently learnign**DSA , Web Developement , competetive programming** 🔥
 
 📚 **Currently Learning**  
-Leveling up my skills in **Competetive Programing ** to create even more dynamic and interactive experiences ⚛️
+Leveling up my skills in **Competetive Programing** to create even more dynamic and interactive experiences ⚛️
+Leveling up my skills in **Web Developement** to create even more dynamic and interactive experiences ⚛️
 
 🛠️ **Tech I Know**  
-- **Frontend**: HTML  
+- **Frontend**: HTML , CSS  
 - **Version Control**: Git, GitHub  
 - **Other Tools**: VS Code,  intellij , replit 
 
